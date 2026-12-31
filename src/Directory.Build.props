@@ -6,12 +6,12 @@
     <LangVersion>8.0</LangVersion>
     <CodeAnalysisRuleSet>MinimumRecommendedRules.ruleset</CodeAnalysisRuleSet>
     <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
-    <Copyright>Cairath &#169; 2018-2022</Copyright>
+    <Copyright>Cairath &#169; 2018-2026</Copyright>
   </PropertyGroup>
 
   <PropertyGroup>
     <SupportedContent>ALL</SupportedContent>
-    <MinimumSupportedBuild>736649</MinimumSupportedBuild>
+    <MinimumSupportedBuild>763796</MinimumSupportedBuild>
     <APIVersion>2</APIVersion>
   </PropertyGroup>
 
