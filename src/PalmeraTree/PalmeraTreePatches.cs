@@ -5,6 +5,7 @@ using static CaiLib.Utils.CarePackagesUtils;
 using static CaiLib.Utils.PlantUtils;
 using static CaiLib.Utils.RecipeUtils;
 using static CaiLib.Utils.StringUtils;
+using TUNING;
 
 namespace PalmeraTree
 {
@@ -20,8 +21,8 @@ namespace PalmeraTree
 				AddPlantSeedStrings(PalmeraTreeConfig.Id, STRINGS.SEEDS.PALMERATREE.NAME, STRINGS.SEEDS.PALMERATREE.DESC);
 				AddFoodStrings(SteamedPalmeraBerryConfig.Id, STRINGS.FOOD.STEAMEDPALMERABERRY.NAME, STRINGS.FOOD.STEAMEDPALMERABERRY.DESC, STRINGS.FOOD.STEAMEDPALMERABERRY.RECIPEDESC);
 				AddFoodStrings(PalmeraBerryConfig.Id, STRINGS.CROPS.PALMERABERRY.NAME, STRINGS.CROPS.PALMERABERRY.DESC);
-				AddCropType(PalmeraBerryConfig.Id, 20, 4);
-			}
+                CROPS.CROP_TYPES.Add(PalmeraTreeConfig.HARVEST);
+            }
 		}
 
 		[HarmonyPatch(typeof(Immigration))]

@@ -6,8 +6,8 @@
     <TargetFramework>net48</TargetFramework>
     <RootNamespace>PalmeraTree</RootNamespace>
     <AssemblyName>PalmeraTree</AssemblyName>
-    <AssemblyVersion>2026.06.19.0</AssemblyVersion>
-    <FileVersion>2026.06.19.0</FileVersion>
+    <AssemblyVersion>2026.12.31.1813</AssemblyVersion>
+    <FileVersion>2026.12.31.1813</FileVersion>
   </PropertyGroup>
   <PropertyGroup>
     <ModName>Palmera Tree</ModName>

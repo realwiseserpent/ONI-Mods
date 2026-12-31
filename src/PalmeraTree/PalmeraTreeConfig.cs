@@ -15,6 +15,8 @@ namespace PalmeraTree
 
         public const float PlantFiberProduction = 4f;          // PlantFiber per cycle
 
+        public static Crop.CropVal HARVEST = new Crop.CropVal(PalmeraBerryConfig.Id, 20 * 600, 4);
+
         public GameObject CreatePrefab()
         {
             var placedEntity = EntityTemplates.CreatePlacedEntity(
@@ -32,12 +34,12 @@ namespace PalmeraTree
 
             EntityTemplates.ExtendEntityToBasicPlant(
                 template: placedEntity,
+                harvest: HARVEST,
                 temperature_lethal_low: 258.15f,
                 temperature_warning_low: 323.15f,
                 temperature_warning_high: 363.15f,
                 temperature_lethal_high: 398.15f,
                 safe_elements: new[] { SimHashes.ChlorineGas },
-                crop_id: PalmeraBerryConfig.Id,
                 baseTraitId: $"{Id}Original",
                 baseTraitName: STRINGS.PLANTS.PALMERATREE.NAME,
                 max_radiation: TUNING.PLANTS.RADIATION_THRESHOLDS.TIER_5);
